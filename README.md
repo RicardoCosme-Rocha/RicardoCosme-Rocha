@@ -137,10 +137,11 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
     <img src="https://skillicons.dev/icons?i=github" />
   </a> 
   
-  <a href="mailto:ricardoreisrocha632@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335"
-         width="48" height="48" alt="Gmail" title="Gmail" />
-  </a>
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ricardoreisrocha632@gmail.com" target="_blank">
+  <img src="https://cdn.simpleicons.org/gmail/EA4335"
+       width="48" height="48"
+       alt="Gmail" title="Enviar e-mail pelo Gmail" />
+</a>
   <a href="https://discord.com/users/934083176073162772">
     <img src="https://cdn.simpleicons.org/discord/5865F2"
          width="48" height="48" alt="Discord" title="Discord" />
