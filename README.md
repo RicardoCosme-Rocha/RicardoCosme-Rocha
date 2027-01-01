@@ -73,7 +73,7 @@ Sou estudante do **Bacharelado em Sistemas de Informação** no **IFNMG – Camp
 
 ---
 
-## 🌐 Vamos nos conectar?
+## 🌐 Entre em contato
 
 <div align="center">
   <a href="https://github.com/RicardoCosme-Rocha"><img src="https://skillicons.dev/icons?i=github" /></a>
