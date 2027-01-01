@@ -52,13 +52,14 @@ Sou estudante do **Bacharelado em Sistemas de Informação** no **IFNMG – Camp
 
 ---
 
-## 📊 Estatísticas e atividade
+## 📊 Estatísticas
 
 <div align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=RicardoCosme-Rocha&theme=tokyonight&hide_border=true" />
-  <br /><br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoCosme-Rocha&theme=tokyo-night&hide_border=true&area=true" />
+  <img height="165" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=RicardoCosme-Rocha&show_icons=true&locale=pt-br&hide=contribs&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics" alt="Estatísticas" />
+  <img height="165" src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=RicardoCosme-Rocha&layout=compact&locale=pt-br&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=ffffff&custom_title=Most%20Used%20Languages" alt="Linguagens mais usadas" />
 </div>
+
+
 
 ---
 
