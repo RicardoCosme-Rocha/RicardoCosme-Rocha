@@ -137,7 +137,7 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
     <img src="https://skillicons.dev/icons?i=github" />
   </a> 
   
-  <a href="mailto:ricardoreisrochha632@gmail.com">
+  <a href="mailto:ricardoreisrocha632@gmail.com">
     <img src="https://cdn.simpleicons.org/gmail/EA4335"
          width="48" height="48" alt="Gmail" title="Gmail" />
   </a>
