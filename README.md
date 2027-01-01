@@ -77,7 +77,7 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 📊 Estatísticas 
 
 <div align="center">
   
@@ -93,7 +93,7 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 
 ---
 
-## 📈 Atividade no GitHub
+## 📈 Atividade
 
 <div align="center">
   
@@ -103,7 +103,7 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos
 <!--
 <div align="center">
 
@@ -138,13 +138,21 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 -->
 ## 🌐 Vamos nos conectar?
 
-<div align="center">
-
+<div align="center">  
   <a href="https://github.com/RicardoCosme-Rocha">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" />
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a> 
+  
+  <a href="mailto:ricardoreisrochha632@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335"
+         width="48" height="48" alt="Gmail" title="Gmail" />
   </a>
-
+  <a href="https://discord.com/users/934083176073162772">
+    <img src="https://cdn.simpleicons.org/discord/5865F2"
+         width="48" height="48" alt="Discord" title="Discord" />
+  </a>
 </div>
+
 
 ---
 
