@@ -11,13 +11,12 @@
     <strong>Estudante de Sistemas de Informação | Desenvolvedor em formação</strong>
   </p>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Explorando+o+mundo+da+tecnologia;Transformando+ideias+em+projetos;Sempre+aprendendo+algo+novo!" />
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+##  Sobre mim
 
 Sou estudante do curso de **Bacharelado em Sistemas de Informação** no Instituto Federal do Norte de Minas Gerais (IFNMG) – Campus Januária.
 
@@ -116,9 +115,6 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 | 💈 Cut Agenda | Sistema de agendamento para barbearia, com área para clientes e profissionais. |
 | 📚 Codes-Facul | Atividades e exercícios desenvolvidos durante a graduação. |
 | 📄 Documentação Lattes | Documentação técnica e acadêmica da Plataforma Lattes. |
-
-🔗 [Acessar Cut Agenda](https://cut-agenda.netlify.app)
-
 ---
 
 ## 🏆 Conquistas
