@@ -1,9 +1,9 @@
 
 <!-- BANNER ANIMADO -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:38BDF8&height=200&section=header&text=RICARDO%20COSME&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=INFORMATION%20SYSTEMS%20%7C%20DEVELOPER&descAlignY=55&descSize=16" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:38BDF8&height=170&section=header&text=RICARDO%20COSME&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=INFORMATION%20SYSTEMS%20%7C%20DEVELOPER&descAlignY=55&descSize=16" />
 
-  <img src="https://github.com/RicardoCosme-Rocha.png" width="145" style="border-radius:50%;" />
+
 
   <h1>Olá, eu sou Ricardo! 👋</h1>
 
@@ -46,39 +46,48 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 
 ### 🛠️ Editores e ferramentas de desenvolvimento
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github" />
-
-![Geany](https://img.shields.io/badge/Geany-4AAE46?style=for-the-badge&logo=geany&logoColor=white)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Geany_logo.svg" width="48" height="48" />
+</div>
 
 ### 🐳 Infraestrutura e virtualização
 
 <img src="https://skillicons.dev/icons?i=docker" />
+<img src="https://cdn.simpleicons.org/virtualbox/183A61"
+     width="48" height="48" alt="VirtualBox" title="VirtualBox" />
 
-![Máquinas Virtuais](https://img.shields.io/badge/Máquinas_Virtuais-0078D4?style=for-the-badge&logo=virtualbox&logoColor=white)
 
 ### 🌐 Redes e conectividade
-
-![ngrok](https://img.shields.io/badge/ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/ngrok/ngrok-original.svg"
+     width="48" height="48" alt="ngrok" title="ngrok" />
 
 ### 🐧 Sistemas operacionais
 
-<img src="https://skillicons.dev/icons?i=linux,windows" />
 
+<div align="center">
+<img src="https://skillicons.dev/icons?i=windows,mint" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg"
+     width="48"
+     height="48"
+     alt="Fedora"
+     title="Fedora" />
 </div>
+
 
 ---
 
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RicardoCosme-Rocha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicardoCosme-Rocha&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=RicardoCosme-Rocha&theme=tokyonight&hide_border=true" />
+  
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RicardoCosme-Rocha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicardoCosme-Rocha&layout=compact&theme=tokyonight&hide_border=true" />
+  
+  <br/>
+  
+  <img width="65%" src="https://streak-stats.demolab.com?user=RicardoCosme-Rocha&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -87,53 +96,53 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 ## 📈 Atividade no GitHub
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoCosme-Rocha&theme=tokyo-night&hide_border=true&area=true" />
+  
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoCosme-Rocha&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
 ---
 
 ## 🚀 Projetos em destaque
-
+<!--
 <div align="center">
 
-<a href="https://github.com/RicardoCosme-Rocha/Codes-Facul">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=RicardoCosme-Rocha&repo=Codes-Facul&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/RicardoCosme-Rocha/Documenta-o-Lattes">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=RicardoCosme-Rocha&repo=Documenta-o-Lattes&theme=tokyonight&hide_border=true" />
-</a>
+  <a href="https://github.com/RicardoCosme-Rocha/Codes-Facul">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=RicardoCosme-Rocha&repo=Codes-Facul&theme=tokyonight&hide_border=true" />
+  </a>
+  
+  <a href="https://github.com/RicardoCosme-Rocha/Documenta-o-Lattes">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=RicardoCosme-Rocha&repo=Documenta-o-Lattes&theme=tokyonight&hide_border=true" />
+  </a>
 
 </div>
 
 ### Outros projetos
-
+-->
 | Projeto | Descrição |
 |---|---|
 | 💈 Cut Agenda | Sistema de agendamento para barbearia, com área para clientes e profissionais. |
 | 📚 Codes-Facul | Atividades e exercícios desenvolvidos durante a graduação. |
 | 📄 Documentação Lattes | Documentação técnica e acadêmica da Plataforma Lattes. |
 ---
-
+<!--
 ## 🏆 Conquistas
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=RicardoCosme-Rocha&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=RicardoCosme-Rocha&theme=tokyonight&no-frame=true&row=1&column=6" />
 
 </div>
 
 ---
-
+-->
 ## 🌐 Vamos nos conectar?
 
 <div align="center">
 
-<a href="https://github.com/RicardoCosme-Rocha">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" />
-</a>
+  <a href="https://github.com/RicardoCosme-Rocha">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  </a>
 
 </div>
 
@@ -141,8 +150,8 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 
 <div align="center">
 
-### 💡 "A tecnologia transforma ideias em possibilidades."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:075985,100:071426&height=120&section=footer" />
+  ### 💡 "A tecnologia transforma ideias em possibilidades."
+  
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:075985,100:071426&height=120&section=footer" />
 
 </div>
