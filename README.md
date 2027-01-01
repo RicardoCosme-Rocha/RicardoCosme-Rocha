@@ -32,21 +32,38 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 
 ---
 
+
 ## ⚡ Tecnologias e ferramentas
 
 <div align="center">
 
-### Linguagens de programação
+### 💻 Linguagens de programação
 
 <img src="https://skillicons.dev/icons?i=java,c,js,html,css" />
 
-### Banco de dados e desenvolvimento
+### 🗄️ Banco de dados e desenvolvimento
 
 <img src="https://skillicons.dev/icons?i=mysql,supabase,nextjs" />
 
-### Ferramentas e ambiente
+### 🛠️ Editores e ferramentas de desenvolvimento
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github" />
+
+![Geany](https://img.shields.io/badge/Geany-4AAE46?style=for-the-badge&logo=geany&logoColor=white)
+
+### 🐳 Infraestrutura e virtualização
+
+<img src="https://skillicons.dev/icons?i=docker" />
+
+![Máquinas Virtuais](https://img.shields.io/badge/Máquinas_Virtuais-0078D4?style=for-the-badge&logo=virtualbox&logoColor=white)
+
+### 🌐 Redes e conectividade
+
+![ngrok](https://img.shields.io/badge/ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white)
+
+### 🐧 Sistemas operacionais
+
+<img src="https://skillicons.dev/icons?i=linux,windows" />
 
 </div>
 
