@@ -2,7 +2,7 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:38BDF8&height=170&section=header&text=RICARDO%20COSME&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=INFORMATION%20SYSTEMS%20%7C%20DEVELOPER&descAlignY=55&descSize=16" />
 
-  <h1>Olá, eu sou Ricardo! 👋</h1>
+  <h1>Olá!👋</h1>
   <p><strong>Information Systems Student | Developer</strong></p>
 </div>
 
