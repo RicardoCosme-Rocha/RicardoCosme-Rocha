@@ -31,41 +31,44 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 
 ---
 
-
 ## ⚡ Tecnologias e ferramentas
+
 <div align="center">
 
 ### 💻 Linguagens de programação
-<img src="https://skillicons.dev/icons?i=java,c,js,html,css" />
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### 🗄️ Banco de dados e desenvolvimento
-<img src="https://skillicons.dev/icons?i=mysql,supabase,nextjs" />
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 ### 🛠️ Editores e ferramentas de desenvolvimento
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Geany_logo.svg" width="48" height="48" />
-</div>
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Geany](https://img.shields.io/badge/Geany-E2B200?style=for-the-badge&logo=gnometerminal&logoColor=black)
 
 ### 🐳 Infraestrutura e virtualização
-<img src="https://skillicons.dev/icons?i=docker" />
-<img src="https://cdn.simpleicons.org/virtualbox/183A61" width="48" height="48" alt="VirtualBox" title="VirtualBox" />
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 
 ### 🌐 Redes e conectividade
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/ngrok/ngrok-original.svg" width="48" height="48" alt="ngrok" title="ngrok" />
+![ngrok](https://img.shields.io/badge/ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white)
 
 ### 🐧 Sistemas operacionais
-<div align="center">
-<img src="https://skillicons.dev/icons?i=windows,mint" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg"
-     width="48"
-     height="48"
-     alt="Fedora"
-     title="Fedora" />
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+
 </div>
 
-
 ---
+
 
 ## 📊 Estatísticas 
 <div align="center"><img width="65%" src="https://streak-stats.demolab.com?user=RicardoCosme-Rocha&theme=tokyonight&hide_border=true" /></div>
