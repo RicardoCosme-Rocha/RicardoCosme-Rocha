@@ -33,38 +33,28 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 
 
 ## ⚡ Tecnologias e ferramentas
-
 <div align="center">
 
 ### 💻 Linguagens de programação
-
 <img src="https://skillicons.dev/icons?i=java,c,js,html,css" />
 
 ### 🗄️ Banco de dados e desenvolvimento
-
 <img src="https://skillicons.dev/icons?i=mysql,supabase,nextjs" />
 
 ### 🛠️ Editores e ferramentas de desenvolvimento
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=vscode,git,github" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Geany_logo.svg" width="48" height="48" />
 </div>
 
 ### 🐳 Infraestrutura e virtualização
-
 <img src="https://skillicons.dev/icons?i=docker" />
-<img src="https://cdn.simpleicons.org/virtualbox/183A61"
-     width="48" height="48" alt="VirtualBox" title="VirtualBox" />
-
+<img src="https://cdn.simpleicons.org/virtualbox/183A61" width="48" height="48" alt="VirtualBox" title="VirtualBox" />
 
 ### 🌐 Redes e conectividade
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/ngrok/ngrok-original.svg"
-     width="48" height="48" alt="ngrok" title="ngrok" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/ngrok/ngrok-original.svg" width="48" height="48" alt="ngrok" title="ngrok" />
 
 ### 🐧 Sistemas operacionais
-
-
 <div align="center">
 <img src="https://skillicons.dev/icons?i=windows,mint" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg"
@@ -78,22 +68,12 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 ---
 
 ## 📊 Estatísticas 
-
-<div align="center">
-   
-  <img width="65%" src="https://streak-stats.demolab.com?user=RicardoCosme-Rocha&theme=tokyonight&hide_border=true" />
-
-</div>
+<div align="center"><img width="65%" src="https://streak-stats.demolab.com?user=RicardoCosme-Rocha&theme=tokyonight&hide_border=true" /></div>
 
 ---
 
 ## 📈 Atividade
-
-<div align="center">
-  
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoCosme-Rocha&theme=tokyo-night&hide_border=true&area=true" />
-
-</div>
+<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoCosme-Rocha&theme=tokyo-night&hide_border=true&area=true" /></div>
 
 ---
 
@@ -131,30 +111,15 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de projetos acadêmi
 ---
 -->
 ## 🌐 Vamos nos conectar?
-
-<div align="center">  
-  <a href="https://github.com/RicardoCosme-Rocha">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a> 
-  
- <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ricardoreisrocha632@gmail.com" target="_blank">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335"
-       width="48" height="48"
-       alt="Gmail" title="Enviar e-mail pelo Gmail" />
-</a>
-  <a href="https://discord.com/users/934083176073162772">
-    <img src="https://cdn.simpleicons.org/discord/5865F2"
-         width="48" height="48" alt="Discord" title="Discord" />
-  </a>
+<div align="center">
+  <a href="https://github.com/RicardoCosme-Rocha"><img src="https://skillicons.dev/icons?i=github" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ricardoreisrocha632@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+  <a href="https://discord.com/users/9340831760731627772"><img src="https://skillicons.dev/icons?i=discord" /></a>
 </div>
-
 
 ---
 
 <div align="center">
-
   ### 💡 "A tecnologia transforma ideias em possibilidades."
-  
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:075985,100:071426&height=120&section=footer" />
-
 </div>
